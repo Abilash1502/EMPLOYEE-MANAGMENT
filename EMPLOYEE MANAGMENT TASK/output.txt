@@ -1,0 +1,23 @@
+
+===== TechCorp Solutions Employee Management System =====
+Employee 'abilash' added successfully to TechCorp Solutions!
+Employee 'abi' added successfully to TechCorp Solutions!
+Employee '101' deleted successfully!
+Employee 'surya' added successfully to TechCorp Solutions!
+
+--- TechCorp Solutions - Employee Records ---
+1. ID: 102 | Name: abi | Role: Manager (hr Dept) | Net Salary: 31500.00
+2. ID: 103 | Name: surya | Role: Manager (AI Dept) | Net Salary: 51000.00
+
+Error: No employee found with ID '101'.
+
+Found: ID=103, Name=surya, Role=Manager (AI Dept)
+Basic: 50000.00, Allowance: 6000.00, Deductions: 5000.00
+Employee record updated successfully!
+
+--- Salary Slip for surya (103) ---
+Basic Salary : 50000.00
+Allowance    : 6000.00
+Deductions   : 5000.00
+Net Salary   : 51000.00
+Exiting Employee Management System. Goodbye!
